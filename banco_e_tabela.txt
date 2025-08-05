@@ -1,0 +1,16 @@
+create database banco_crud;
+
+use banco_crud;
+
+create table tb_user(
+id_user int primary key identity(1,1),
+nome varchar(64) not null,
+email varchar(64) not null,
+senha varchar(32) not null,
+nivel_acesso int not null
+);
+
+insert into tb_user(nome, email,senha,nivel_acesso)values
+('Fábio Venâncio','fabio@aluguelcarros.com','fabio123',1);
+
+select * from tb_user;
